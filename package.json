@@ -1,0 +1,1 @@
+{"description":"One line, in the office printer's own voice: its comeback to the jams, error codes and thumps.","license":"MIT","main":"main.ts","name":"the-printer-finally-answers","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
